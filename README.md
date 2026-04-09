@@ -73,6 +73,6 @@ Educase-India-Assigment/
 
 ## Author
 
-- Daksh Yadav
+- Faizan Khan
 - Full-stack developer
 - GitHub: 0dux

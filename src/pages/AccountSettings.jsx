@@ -1,10 +1,10 @@
 import { useLocation } from "react-router-dom";
-import userImg from "../assets/img/profile-avatar.png";
+import userImg from "../assets/img/Photo.jpeg";
 import { Card } from "../components";
 
 export const AccountSettings = () => {
     const { state } = useLocation();
-    const bio = "Lorem Ipsum Dolor Sit Amet, Consetetur Sadipscing Elitr, Sed Diam Nonumy Eirmod Tempor Invidunt Ut Labore Et Dolore Magna Aliquyam Erat, Sed Diam";
+    const bio = "Faizan Khan, A Motivated Final Year Student And Aspiring React Developer, Skilled In Modern Web Development, Focused On Building Interactive And Responsive Applications While Continuously Learning And Growing In A Professional Environment.";
 
     return (
         <div className="h-full flex flex-col">
